@@ -1,0 +1,1 @@
+*** Simple mockup for basic authentication
